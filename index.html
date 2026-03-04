@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Arena Survival Avansat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>Cyber Arena Survival</header>
+
+<section id="menu">
+    <button id="startBtn">Start</button>
+    <button id="instructionsBtn">Instrucțiuni</button>
+    <button id="restartBtn" style="display:none;">Restart</button>
+    <div id="instructions">
+        <p>Control: WASD sau săgeți</p>
+        <p>Trage: SPACE</p>
+        <p>Pauză: P</p>
+    </div>
+</section>
+
+<canvas id="gameCanvas"></canvas>
+
+<div id="hud">
+    <div id="score">Scor: 0</div>
+    <div id="lives">HP: <span id="hp">100</span></div>
+    <div id="timer">Timp: 0s</div>
+    <div id="fps">FPS: 0</div>
+</div>
+
+<button id="darkModeBtn">Dark / Neon Mode</button>
+
+<script src="game.js"></script>
+</body>
+</html>
